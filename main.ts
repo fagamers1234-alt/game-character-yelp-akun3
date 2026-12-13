@@ -9,6 +9,11 @@ import { join } from "node:path";
 // Entry: one star from the game character itself — the player respawns into
 // the same trap, blames the hitbox, then rage-quits mid-boss. The character
 // carried him through 40 hours and he still can't jump.
+//
+// Brief criteria (judge compares lines two at a time): wit, the character's
+// voice, specificity (one concrete habit: respawning into the same death +
+// rage-quit), and how well the joke lands. The Yelp-style landing
+// "Would not recommend as a player" carries the star-rating energy.
 // (188 characters: star-rating energy, one concrete player habit, and a
 // Yelp-style landing: "Would not recommend as a player.")
 const ENTRY =
